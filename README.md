@@ -2,12 +2,6 @@
 
 A small, private-by-default trading journal for recording screenshots, entry and exit reasoning, realized P&L, and lessons learned. It is a static app: no account, server, or database setup is needed.
 
-## Use it
-
-1. Open [`index.html`](./index.html) in a modern browser, or enable GitHub Pages for this repository and open the Pages URL.
-2. Record the date, symbol, side, and realized P&L. Add your entry/exit prices, reasoning, lesson, and screenshot when useful.
-3. Review net P&L, win rate, best trade, and the journal milestones as your sample grows.
-4. Use **Export backup** to download a JSON backup. **Import backup** restores or merges entries from a backup.
 
 ## Privacy and backups
 
